@@ -7,7 +7,7 @@
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 <p align="center">
-  <img src="images/Air_avion.png" alt="Airline" width="600">
+  <img src="images/Air_avion.jpg" alt="Airline" width="600">
 </p>
 
 </div>
